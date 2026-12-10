@@ -9,6 +9,7 @@ Works with Claude Code, Gemini CLI, Codex CLI, OpenCode, Junie (JetBrains), Curs
 Replace `YOUR_USERNAME` with the GitHub account hosting this repo.
 
 ```bash
+<<<<<<< HEAD
 npx github:YOUR_USERNAME/code-mentor
 ```
 
@@ -16,6 +17,9 @@ That opens an interactive menu. Or install the command permanently:
 
 ```bash
 npm install -g github:YOUR_USERNAME/code-mentor
+=======
+npm install -g github:j3remyC/code-mentor
+>>>>>>> f3f10c6fb1da32aa19854e17bca36f4c31e0b0d5
 code-mentor
 ```
 
