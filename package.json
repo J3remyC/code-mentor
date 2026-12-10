@@ -1,0 +1,10 @@
+{
+  "name": "code-mentor",
+  "version": "1.0.0",
+  "description": "Installs a programming-mentor skill/instructions into Claude Code, Gemini CLI, Codex CLI, Cursor and Copilot so your AI teaches you to code instead of coding for you.",
+  "bin": { "code-mentor": "bin/cli.js" },
+  "files": ["bin", "content", "README.md", "LICENSE"],
+  "engines": { "node": ">=16" },
+  "keywords": ["claude", "claude-code", "skill", "ai", "mentor", "learning", "gemini-cli", "codex", "cursor", "copilot"],
+  "license": "MIT"
+}
