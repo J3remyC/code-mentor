@@ -7,12 +7,6 @@ Works with Claude Code, Gemini CLI, Codex CLI, Cursor and GitHub Copilot.
 ## Install (needs Node.js 16+)
 
 ```bash
-npx github:j3remyC/code-mentor
-```
-
-That auto-detects Claude Code, Gemini CLI and Codex CLI and installs globally. Or install the command permanently:
-
-```bash
 npm install -g github:j3remyC/code-mentor
 code-mentor
 ```
